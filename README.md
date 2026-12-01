@@ -74,13 +74,3 @@
     <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white"/>
     <img src="https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white"/>
 </div>
-
-<br/>
-
-
-<br/>
-
-<h4 align="left">📊 GitHub Stats</h4>
-<div align="left">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fu013&langs_count=6&theme=dark"/>
-</div>

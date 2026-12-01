@@ -77,31 +77,6 @@
 
 <br/>
 
-<h4 align="left">🏅 Certifications</h4>
-<div align="left">
-    <img src="https://img.shields.io/badge/SQLD-4479A1?style=flat"/>
-    <img src="https://img.shields.io/badge/ADsP-475569?style=flat"/>
-</div>
-
-<br/>
-
-<h4 align="left">📖 Studying</h4>
-<div align="left">
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white"/>
-</div>
-
-<br/>
-
-<h4 align="left">📧 Contact & Portfolio</h4>
-<div align="left">
-    <a href="mailto:fu017@naver.com">
-        <img src="https://img.shields.io/badge/Mail-03C75A?style=flat&logo=naver&logoColor=white"/>
-    </a>
-    <a href="YOUR_NOTION_URL">
-        <img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white"/>
-    </a>
-</div>
 
 <br/>
 
